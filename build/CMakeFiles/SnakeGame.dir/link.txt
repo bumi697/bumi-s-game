@@ -1,0 +1,3 @@
+D:\gameDesign\mingw64\bin\cmake.exe -E rm -f CMakeFiles\SnakeGame.dir/objects.a
+D:\gameDesign\mingw64\bin\ar.exe qc CMakeFiles\SnakeGame.dir/objects.a @CMakeFiles\SnakeGame.dir\objects1.rsp
+D:\gameDesign\mingw64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\SnakeGame.dir/objects.a -Wl,--no-whole-archive -o SnakeGame.exe -Wl,--out-implib,libSnakeGame.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\SnakeGame.dir\linkLibs.rsp

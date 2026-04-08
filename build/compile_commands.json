@@ -1,0 +1,56 @@
+[
+{
+  "directory": "C:/Users/bumi/Desktop/SnakeGame/build",
+  "command": "D:\\gameDesign\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\SnakeGame.dir\\core\\GameLoop.cpp.obj -c C:\\Users\\bumi\\Desktop\\SnakeGame\\core\\GameLoop.cpp",
+  "file": "C:/Users/bumi/Desktop/SnakeGame/core/GameLoop.cpp",
+  "output": "CMakeFiles/SnakeGame.dir/core/GameLoop.cpp.obj"
+},
+{
+  "directory": "C:/Users/bumi/Desktop/SnakeGame/build",
+  "command": "D:\\gameDesign\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\SnakeGame.dir\\core\\StateMachine.cpp.obj -c C:\\Users\\bumi\\Desktop\\SnakeGame\\core\\StateMachine.cpp",
+  "file": "C:/Users/bumi/Desktop/SnakeGame/core/StateMachine.cpp",
+  "output": "CMakeFiles/SnakeGame.dir/core/StateMachine.cpp.obj"
+},
+{
+  "directory": "C:/Users/bumi/Desktop/SnakeGame/build",
+  "command": "D:\\gameDesign\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\SnakeGame.dir\\gameplay\\Food.cpp.obj -c C:\\Users\\bumi\\Desktop\\SnakeGame\\gameplay\\Food.cpp",
+  "file": "C:/Users/bumi/Desktop/SnakeGame/gameplay/Food.cpp",
+  "output": "CMakeFiles/SnakeGame.dir/gameplay/Food.cpp.obj"
+},
+{
+  "directory": "C:/Users/bumi/Desktop/SnakeGame/build",
+  "command": "D:\\gameDesign\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\SnakeGame.dir\\gameplay\\Snake.cpp.obj -c C:\\Users\\bumi\\Desktop\\SnakeGame\\gameplay\\Snake.cpp",
+  "file": "C:/Users/bumi/Desktop/SnakeGame/gameplay/Snake.cpp",
+  "output": "CMakeFiles/SnakeGame.dir/gameplay/Snake.cpp.obj"
+},
+{
+  "directory": "C:/Users/bumi/Desktop/SnakeGame/build",
+  "command": "D:\\gameDesign\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\SnakeGame.dir\\main.cpp.obj -c C:\\Users\\bumi\\Desktop\\SnakeGame\\main.cpp",
+  "file": "C:/Users/bumi/Desktop/SnakeGame/main.cpp",
+  "output": "CMakeFiles/SnakeGame.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/bumi/Desktop/SnakeGame/build",
+  "command": "D:\\gameDesign\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\SnakeGame.dir\\persistence\\SaveSystem.cpp.obj -c C:\\Users\\bumi\\Desktop\\SnakeGame\\persistence\\SaveSystem.cpp",
+  "file": "C:/Users/bumi/Desktop/SnakeGame/persistence/SaveSystem.cpp",
+  "output": "CMakeFiles/SnakeGame.dir/persistence/SaveSystem.cpp.obj"
+},
+{
+  "directory": "C:/Users/bumi/Desktop/SnakeGame/build",
+  "command": "D:\\gameDesign\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\SnakeGame.dir\\systems\\InputSystem.cpp.obj -c C:\\Users\\bumi\\Desktop\\SnakeGame\\systems\\InputSystem.cpp",
+  "file": "C:/Users/bumi/Desktop/SnakeGame/systems/InputSystem.cpp",
+  "output": "CMakeFiles/SnakeGame.dir/systems/InputSystem.cpp.obj"
+},
+{
+  "directory": "C:/Users/bumi/Desktop/SnakeGame/build",
+  "command": "D:\\gameDesign\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\SnakeGame.dir\\systems\\RenderSystem.cpp.obj -c C:\\Users\\bumi\\Desktop\\SnakeGame\\systems\\RenderSystem.cpp",
+  "file": "C:/Users/bumi/Desktop/SnakeGame/systems/RenderSystem.cpp",
+  "output": "CMakeFiles/SnakeGame.dir/systems/RenderSystem.cpp.obj"
+},
+{
+  "directory": "C:/Users/bumi/Desktop/SnakeGame/build",
+  "command": "D:\\gameDesign\\mingw64\\bin\\g++.exe  @CMakeFiles/SnakeGame.dir/includes_CXX.rsp -g -std=gnu++11 -o CMakeFiles\\SnakeGame.dir\\systems\\TimeSystem.cpp.obj -c C:\\Users\\bumi\\Desktop\\SnakeGame\\systems\\TimeSystem.cpp",
+  "file": "C:/Users/bumi/Desktop/SnakeGame/systems/TimeSystem.cpp",
+  "output": "CMakeFiles/SnakeGame.dir/systems/TimeSystem.cpp.obj"
+}
+]

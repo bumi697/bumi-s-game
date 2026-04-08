@@ -1,0 +1,32 @@
+CMakeFiles/SnakeGame.dir/systems/TimeSystem.cpp.obj: \
+ C:\Users\bumi\Desktop\SnakeGame\systems\TimeSystem.cpp \
+ C:\Users\bumi\Desktop\SnakeGame\systems\TimeSystem.h \
+ D:/gameDesign/mingw64/include/c++/15.2.0/chrono \
+ D:/gameDesign/mingw64/include/c++/15.2.0/bits/chrono.h \
+ D:/gameDesign/mingw64/include/c++/15.2.0/ratio \
+ D:/gameDesign/mingw64/include/c++/15.2.0/type_traits \
+ D:/gameDesign/mingw64/include/c++/15.2.0/x86_64-w64-mingw32/bits/c++config.h \
+ D:/gameDesign/mingw64/include/c++/15.2.0/x86_64-w64-mingw32/bits/os_defines.h \
+ D:/gameDesign/mingw64/include/c++/15.2.0/x86_64-w64-mingw32/bits/cpu_defines.h \
+ D:/gameDesign/mingw64/include/c++/15.2.0/bits/version.h \
+ D:/gameDesign/mingw64/include/c++/15.2.0/cstdint \
+ D:/gameDesign/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stdint.h \
+ D:/gameDesign/mingw64/x86_64-w64-mingw32/include/stdint.h \
+ D:/gameDesign/mingw64/x86_64-w64-mingw32/include/crtdefs.h \
+ D:/gameDesign/mingw64/x86_64-w64-mingw32/include/corecrt.h \
+ D:/gameDesign/mingw64/x86_64-w64-mingw32/include/_mingw.h \
+ D:/gameDesign/mingw64/x86_64-w64-mingw32/include/_mingw_mac.h \
+ D:/gameDesign/mingw64/x86_64-w64-mingw32/include/_mingw_secapi.h \
+ D:/gameDesign/mingw64/x86_64-w64-mingw32/include/vadefs.h \
+ D:/gameDesign/mingw64/x86_64-w64-mingw32/include/sdks/_mingw_ddk.h \
+ D:/gameDesign/mingw64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stddef.h \
+ D:/gameDesign/mingw64/x86_64-w64-mingw32/include/stddef.h \
+ D:/gameDesign/mingw64/include/c++/15.2.0/limits \
+ D:/gameDesign/mingw64/include/c++/15.2.0/ctime \
+ D:/gameDesign/mingw64/x86_64-w64-mingw32/include/time.h \
+ D:/gameDesign/mingw64/x86_64-w64-mingw32/include/sys/timeb.h \
+ D:/gameDesign/mingw64/x86_64-w64-mingw32/include/sec_api/sys/timeb_s.h \
+ D:/gameDesign/mingw64/x86_64-w64-mingw32/include/_timeval.h \
+ D:/gameDesign/mingw64/x86_64-w64-mingw32/include/pthread_time.h \
+ D:/gameDesign/mingw64/x86_64-w64-mingw32/include/pthread_compat.h \
+ D:/gameDesign/mingw64/include/c++/15.2.0/bits/parse_numbers.h
